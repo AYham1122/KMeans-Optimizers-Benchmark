@@ -19,11 +19,11 @@ This project explores **Unsupervised Learning** by implementing **K-Means Cluste
 
 | Notebook | Optimizer | Description |
 | :--- | :--- | :--- |
-| `01_KMeans_Batch_GD_Silhouette.ipynb` | **Batch Gradient Descent (GD)** | Updates centroids once per epoch using all points in each cluster. Smooth and stable convergence. |
-| `02_KMeans_SGD_Silhouette.ipynb` | **Stochastic Gradient Descent (SGD)** | Updates the closest centroid after each single shuffled data point. Fast initial drop with slight oscillations. |
-| `03_KMeans_MiniBatch_Silhouette.ipynb` | **Mini-Batch GD** | A balanced middle ground updating centroids using small batches (`batch_size=32`). |
-| `04_KMeans_RMSProp_Silhouette.ipynb` | **RMSProp** | Adapts the learning rate for each centroid using a moving average of squared gradients. |
-| `05_KMeans_Adam_Silhouette.ipynb` | **Adam** | Combines Momentum and RMSProp with bias correction for fast and stable convergence. |
+| `KMeans_Batch_GD_Silhouette.ipynb` | **Batch Gradient Descent (GD)** | Updates centroids once per epoch using all points in each cluster. Smooth and stable convergence. |
+| `KMeans_SGD_Silhouette.ipynb` | **Stochastic Gradient Descent (SGD)** | Updates the closest centroid after each single shuffled data point. Fast initial drop with slight oscillations. |
+| `KMeans_MiniBatch_Silhouette.ipynb` | **Mini-Batch GD** | A balanced middle ground updating centroids using small batches (`batch_size=32`). |
+| `KMeans_RMSProp_Silhouette.ipynb` | **RMSProp** | Adapts the learning rate for each centroid using a moving average of squared gradients. |
+| `KMeans_Adam_Silhouette.ipynb` | **Adam** | Combines Momentum and RMSProp with bias correction for fast and stable convergence. |
 | `KMeans_Optimizers_Comparison.ipynb` | **Comparison Notebook** | Runs all 5 optimizers side-by-side and compares Silhouette Score, Final Loss (MSE), Execution Time, and Loss Curves. |
 
 ---
